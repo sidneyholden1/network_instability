@@ -1,0 +1,10 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Solver run output (regenerate via solver.py; not part of the archive)
+output/
+
+# OS cruft
+.DS_Store
